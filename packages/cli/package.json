@@ -1,0 +1,18 @@
+{
+  "name": "@demonorepo-npm/cli",
+  "version": "1.0.0",
+  "description": "CLI tool for the demonorepo-npm monorepo",
+  "main": "index.js",
+  "bin": {
+    "demonorepo": "./index.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["cli", "monorepo"],
+  "license": "MIT",
+  "dependencies": {
+    "@demonorepo-npm/core": "*",
+    "@demonorepo-npm/utils": "*"
+  }
+}
