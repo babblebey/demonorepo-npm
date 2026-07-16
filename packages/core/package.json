@@ -1,0 +1,14 @@
+{
+  "name": "@demonorepo-npm/core",
+  "version": "1.0.0",
+  "description": "Core library for the demonorepo-npm monorepo",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["core", "monorepo"],
+  "license": "MIT",
+  "dependencies": {
+    "@demonorepo-npm/utils": "*"
+  }
+}

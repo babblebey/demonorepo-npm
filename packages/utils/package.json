@@ -1,0 +1,11 @@
+{
+  "name": "@demonorepo-npm/utils",
+  "version": "1.0.0",
+  "description": "Shared utility functions for the demonorepo-npm monorepo",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["utils", "monorepo"],
+  "license": "MIT"
+}
